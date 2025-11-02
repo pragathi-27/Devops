@@ -17,7 +17,7 @@ In addition to negotiator, it allows:
 - Returns `false` when no types match
 - Treats non-existent headers as `*`
 
-## Installation
+## Installation  of node.js
 
 This is a [Node.js](https://nodejs.org/en/) module available through the
 [npm registry](https://www.npmjs.com/). Installation is done using the
